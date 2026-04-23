@@ -1,0 +1,7 @@
+.env
+.env.local
+node_modules/
+.zchat-server.out.log
+.zchat-server.err.log
+*.log
+firebase-adminsdk-*.json

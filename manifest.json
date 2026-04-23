@@ -1,0 +1,21 @@
+{
+  "name": "Nexify Connect",
+  "short_name": "Nexify",
+  "description": "Premium realtime messaging, rooms, voice calls, video calls, and social discovery with Firebase signaling.",
+  "start_url": "./index.html?v=6",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["social", "communication"],
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./assets/nexify-connect-logo.png?v=2",
+      "sizes": "768x768",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
